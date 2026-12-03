@@ -1,0 +1,7 @@
+﻿# Нормализация переводов строк: в репозитории LF, в рабочей копии — как принято в ОС
+* text=auto
+
+*.py text
+*.md text
+LICENSE text
+.gitignore text
